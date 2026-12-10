@@ -53,6 +53,8 @@ Per the format rule: every piece ships as **1 still + 1 ~7s micro-motion video**
 Animate the provided image into a single continuous 7-second cinematic donghua shot. Preserve the ice phoenix's identity, feather pattern, frost veins, the cracked frozen lake, distant peaks and aurora sky. The phoenix slowly raises its head toward the camera and gives a subtle blink while breathing gently. Individual crystal feathers shimmer; loose snow dust slides from its wings; tail streamers sway in a slow cold wind. Snow particles drift through the foreground; faint aurora light ripples slowly across the sky; frost creeps subtly across the cracked ice. Camera performs a very slow, smooth cinematic push-in toward the phoenix's face with subtle depth parallax. Maintain the moonlit glacier-blue lighting and premium donghua aesthetic. Motion should be restrained, graceful and physically believable. No sudden movement, wing flapping, talking, camera shake, cuts, morphing, changing feather pattern, changing face, changing background, or text.
 ```
 
+**Rendered motion preview:** `assets/reel-7s-preview.mp4` — a 7-second render of this shot's camera and environment motion (slow push-in toward the phoenix, three depth layers of drifting snow, subtle frost-glow pulse, soft wind ambience), animated procedurally from `assets/reel-source-9x16.jpg`. Character micro-motion (head lift, blink, breathing) still needs an image-to-video model — feed the source frame and the prompt above into Runway / Kling / Luma / Sora for the full AI take.
+
 ## Expanded prompt kit — recreate the look
 
 Use these as starting points, then adapt aspect ratio and prompt syntax to the image model you're using. For a consistent set, keep the same palette, lighting language, and film texture across every frame.
@@ -156,5 +158,7 @@ The portrait frames are candidates for the missing `.work-tall` portrait slot on
 ## Asset status
 
 - `assets/preview-hero.jpg` — AI preview render of Prompt A (generated 2026-12-10 as a proof of concept; rendered wide — regenerate at 4:5 for production use).
+- `assets/reel-source-9x16.jpg` — vertical 9:16 source still for the reel (AI render, 2026-12-10).
+- `assets/reel-7s-preview.mp4` — 7s rendered motion preview (procedural push-in + snow + glow pulse + wind ambience; 720×1280, 24 fps).
 - Production stills: generate with your target model and commit optimized JPGs here (2× frame size, JPG q~82, per the strategy export rule).
-- The 7s micro-motion reel has not been generated yet.
+- The full AI micro-motion reel (character head lift, blink, breathing) is pending — generate from `assets/reel-source-9x16.jpg` in an image-to-video model.
